@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 
 # 👋 Hi, I'm David Ngo  
 
-🎓 Computer Science Graduate (2024)  
+🎓 Computer Science Graduate (2025)  
 💻 Software Engineer 
 📍 San Jose, CA  
 
